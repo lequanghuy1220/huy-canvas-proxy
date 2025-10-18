@@ -1,0 +1,12 @@
+{
+  "name": "huy-canvas-proxy",
+  "version": "1.0.0",
+  "description": "Proxy app for Salesforce Canvas integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
